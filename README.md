@@ -37,7 +37,7 @@ A student cannot enroll in the same course twice, because of `UNIQUE (student_id
 
 ## ER Diagram
 
-![ER Diagram](B103C-Databases-and-Big-Data/Diagrams/diagram.png)
+![ER Diagram](Diagrams/diagram.png)
 
 ## How to Run
 
